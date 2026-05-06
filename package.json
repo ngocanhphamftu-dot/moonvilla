@@ -1,0 +1,14 @@
+{
+  "name": "moonvilla-c27-blog",
+  "version": "1.0.0",
+  "description": "Static blog builder cho Moon Villa C27 Tam Đảo — fetch từ Google Sheets, render HTML với SEO đầy đủ",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build-blog.js",
+    "build:blog": "node build-blog.js"
+  },
+  "dependencies": {
+    "marked": "^14.1.4"
+  }
+}

@@ -1,0 +1,27 @@
+name = "moon-villa-chat"
+main = "chat.js"
+compatibility_date = "2025-01-01"
+
+# Env vars công khai (không nhạy cảm). Secret OPENAI_API_KEY set qua:
+#   npx wrangler secret put OPENAI_API_KEY
+# (Lấy key tại https://platform.openai.com/api-keys)
+[vars]
+# Domain được phép gọi Worker (CORS whitelist).
+# Bao gồm cả localhost (dev) + production domain (real users).
+ALLOWED_ORIGINS = "http://localhost:8765,http://127.0.0.1:8765,https://moonvillatamdao.com,https://www.moonvillatamdao.com"
+
+# URL Google Sheet tab "FAQ" (Publish to web → CSV). Có thể để trống,
+# Worker sẽ dùng SEED_FAQ trong villa-data.js.
+FAQ_SHEET_CSV_URL = ""
+
+# OpenAI model. Worker dùng fallback chain (primary → gpt-4o) để chịu throttle.
+#   - gpt-4o-mini   ← mặc định: rẻ (~$0.15/1M input), nhanh, tiếng Việt tốt, đủ cho FAQ
+#   - gpt-4o        ← fallback: mạnh hơn ~15× đắt, chỉ dùng khi primary 429/5xx
+#   - gpt-4.1-mini  ← alt hiện đại hơn (tùy availability tài khoản)
+OPENAI_MODEL = "gpt-4o-mini"
+
+# ----- Production override (uncomment khi deploy) -----
+# [env.production.vars]
+# ALLOWED_ORIGINS = "https://moonvillac27.com,https://www.moonvillac27.com"
+# FAQ_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/.../pub?gid=...&single=true&output=csv"
+# OPENAI_MODEL = "gpt-4o-mini"

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#3F5A4E">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Blog Moon Villa C27 Tam Đảo — tin tức, trải nghiệm, lịch trình và gợi ý du lịch cho đoàn công ty, gia đình tại sân Golf Tam Đảo.">
+
+<title>Blog Moon Villa C27 Tam Đảo — Tin tức &amp; Trải nghiệm</title>
+
+<link rel="canonical" href="https://moonvillatamdao.com/blog/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%233F5A4E'/%3E%3Ctext x='50' y='68' font-size='60' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23C9B48A'%3EM%3C/text%3E%3C/svg%3E">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blog Moon Villa C27 Tam Đảo">
+<meta property="og:description" content="Tin tức, trải nghiệm, lịch trình và gợi ý du lịch cho đoàn công ty, gia đình tại sân Golf Tam Đảo.">
+<meta property="og:url" content="https://moonvillatamdao.com/blog/">
+<meta property="og:image" content="https://moonvillatamdao.com/images/387130820_310537228388043_7185651664563429947_n.jpg">
+<meta property="og:locale" content="vi_VN">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a href="../index.html" class="nav__logo">Moon Villa <span>C27</span></a>
+    <nav class="nav__menu" id="nav-menu" aria-label="Main">
+      <a href="../index.html">Trang chủ</a>
+      <a href="index.html" aria-current="page">Blog</a>
+      <a href="../index.html#tien-ich">Tiện ích</a>
+      <a href="../index.html#lich-trong">Lịch trống</a>
+      <a href="../index.html#lien-he">Liên hệ</a>
+      <div class="nav__mobile-cta">
+        <a href="tel:+84962090938" class="nav__mobile-cta-phone">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Gọi 0962 090 938
+        </a>
+        <a href="https://zalo.me/0962090938" target="_blank" rel="noopener" class="nav__mobile-cta-zalo">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Chat Zalo
+        </a>
+      </div>
+    </nav>
+    <a href="tel:+84962090938" class="nav__phone" data-content="hotline-tel">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span data-content="hotline">0962 090 938</span>
+    </a>
+    <button class="nav__toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav__backdrop" aria-hidden="true"></div>
+</header>
+
+<script>
+(function() {
+  const toggle = document.querySelector('.nav__toggle');
+  const menu = document.querySelector('.nav__menu');
+  const backdrop = document.querySelector('.nav__backdrop');
+  if (!toggle || !menu) return;
+  const closeMenu = () => {
+    menu.classList.remove('is-open');
+    toggle.classList.remove('is-active');
+    if (backdrop) backdrop.classList.remove('is-visible');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  };
+  const openMenu = () => {
+    menu.classList.add('is-open');
+    toggle.classList.add('is-active');
+    if (backdrop) backdrop.classList.add('is-visible');
+    toggle.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  };
+  toggle.addEventListener('click', () => {
+    menu.classList.contains('is-open') ? closeMenu() : openMenu();
+  });
+  if (backdrop) backdrop.addEventListener('click', closeMenu);
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu.classList.contains('is-open')) closeMenu();
+  });
+})();
+</script>
+
+<section class="blog-hero">
+  <div class="container container--narrow text-center">
+    <p class="eyebrow">Blog Moon Villa C27</p>
+    <h1 class="display">Tin tức &amp; Trải nghiệm</h1>
+    <div class="divider"></div>
+    <p class="lead">Cập nhật những câu chuyện mới nhất về villa, gợi ý lịch trình, và trải nghiệm thực tế từ các đoàn khách đã lưu trú tại Moon Villa C27 Tam Đảo.</p>
+  </div>
+</section>
+
+<section class="section section--cream">
+  <div class="container">
+    <div class="blog-grid">
+      
+      <a href="cam-nang-du-lich-tam-dao-mua-he-2026.html" class="blog-card">
+        <div class="blog-card__image"><img src="../images/banner3.jpg" alt="Cẩm nang du lịch Tam Đảo mùa hè 2026: 5 trải nghiệm không thể bỏ lỡ cùng Moon Villa C27" loading="lazy"></div>
+        <div class="blog-card__body">
+          <div class="blog-card__date">14 Tháng 4, 2026</div>
+          <h3>Cẩm nang du lịch Tam Đảo mùa hè 2026: 5 trải nghiệm không thể bỏ lỡ cùng Moon Villa C27</h3>
+          <p>Trốn nóng mùa hè 2026 tại Tam Đảo — thị trấn mờ sương se lạnh quanh năm. Moon Villa C27 bật mí 5 điểm thăm quan đặc sắc: check-in thị trấn, Thiền Viện Trúc Lâm, Vườn Quốc Gia, Trại Gấu và sân Golf.</p>
+          <span class="blog-card__more">Đọc tiếp →</span>
+        </div>
+      </a>
+
+      <a href="5-ly-do-team-building-tam-dao.html" class="blog-card">
+        <div class="blog-card__image"><img src="../images/399548327_326190593489373_603515740155264802_n.jpg" alt="5 lý do chọn Moon Villa C27 cho team building 50 người tại Tam Đảo" loading="lazy"></div>
+        <div class="blog-card__body">
+          <div class="blog-card__date">14 Tháng 4, 2026</div>
+          <h3>5 lý do chọn Moon Villa C27 cho team building 50 người tại Tam Đảo</h3>
+          <p>Với bể bơi vô cực 120m², sân vườn 800m² và sức chứa 60 khách, Moon Villa C27 là lựa chọn hàng đầu cho team building đoàn công ty tại Tam Đảo.</p>
+          <span class="blog-card__more">Đọc tiếp →</span>
+        </div>
+      </a>
+
+      <a href="tour-be-boi-vo-cuc-moon-villa.html" class="blog-card">
+        <div class="blog-card__image"><img src="../images/387130820_310537228388043_7185651664563429947_n.jpg" alt="Tour 360° bể bơi vô cực 120m² và thác nước tại Moon Villa Tam Đảo" loading="lazy"></div>
+        <div class="blog-card__body">
+          <div class="blog-card__date">13 Tháng 4, 2026</div>
+          <h3>Tour 360° bể bơi vô cực 120m² và thác nước tại Moon Villa Tam Đảo</h3>
+          <p>Khám phá bể bơi vô cực 120m² với thác nước tự nhiên chảy quanh năm — điểm nhấn kiến trúc của Moon Villa C27 Tam Đảo.</p>
+          <span class="blog-card__more">Đọc tiếp →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container text-center">
+    <div class="footer__logo">Moon Villa <span>C27</span></div>
+    <div class="divider"></div>
+    <p class="footer__tag">Biệt thự nghỉ dưỡng cao cấp tại Tam Đảo</p>
+    <div class="footer__links">
+      <a href="../index.html">Trang chủ</a>
+      <a href="index.html">Blog</a>
+      <a href="../index.html#tien-ich">Tiện ích</a>
+      <a href="../index.html#bang-gia">Bảng giá</a>
+      <a href="../index.html#lien-he">Liên hệ</a>
+    </div>
+    <p class="footer__copy">© 2026 Moon Villa C27 Tam Đảo. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="floating">
+  <a href="../index.html#lich-trong" class="floating__btn floating__btn--calendar" aria-label="Xem lịch trống">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg>
+  </a>
+  <a href="https://zalo.me/0962090938" target="_blank" rel="noopener" class="floating__btn floating__btn--chat" aria-label="Chat Zalo" data-content="zalo-link">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>
